@@ -10,19 +10,19 @@ Firmware Rust, [RTIC](https://rtic.rs/) can be found at: https://github.com/rgou
 
 # CH32X
 
-## [CH32-36](https://github.com/rgoulter/keyboard-labs#ch32x-36-low-budget-36-key-split-keyboard-with-smt-components)
+## [CH32X-36](https://github.com/rgoulter/keyboard-labs#ch32x-36-low-budget-36-key-split-keyboard-with-smt-components)
 
 Firmware, C with Nickel codegen, can be found at: https://github.com/rgoulter/smart-keymap/tree/master/firmware/ch32x035-usb-device-compositekm-c
 
 <img src="https://raw.githubusercontent.com/rgoulter/keyboard-labs/master/docs/images/keyboards/ch32x-36/ch32x-36.JPG" width=600 />
 
-## [CH32-48](https://github.com/rgoulter/keyboard-labs#ch32x-48-low-budget-pcba-in-bm40jj40-form-factor)
+## [CH32X-48](https://github.com/rgoulter/keyboard-labs#ch32x-48-low-budget-pcba-in-bm40jj40-form-factor)
 
 Firmware, C with Nickel codegen, can be found at: https://github.com/rgoulter/smart-keymap/tree/master/firmware/ch32x035-usb-device-compositekm-c
 
 <img src="https://raw.githubusercontent.com/rgoulter/keyboard-labs/master/docs/images/keyboards/ch32x-48/ch32x-48.JPG" width=600 />
 
-## [CH32-75](https://github.com/rgoulter/keyboard-labs#ch32x-75-lpr-low-budget-pcba-with-low-profile-redragon-switches)
+## [CH32X-75-LPR](https://github.com/rgoulter/keyboard-labs#ch32x-75-lpr-low-budget-pcba-with-low-profile-redragon-switches)
 
 Firmware, C with Nickel codegen, can be found at: https://github.com/rgoulter/smart-keymap/tree/master/firmware/ch32x035-usb-device-compositekm-c
 
@@ -42,6 +42,6 @@ Firmware, C with Nickel codegen, can be found at: https://github.com/rgoulter/sm
 
 Firmware Rust, [RTIC](https://rtic.rs/) can be found at: https://github.com/rgoulter/smart-keymap/tree/master/stm32f4-rtic-smart-keyboard
 
-Firmware Rust, [Emabssy](https://embassy.dev/) can be found at: https://github.com/rgoulter/smart-keymap/tree/master/stm32-embassy-smart-keyboard
+Firmware Rust, [Embassy](https://embassy.dev/) can be found at: https://github.com/rgoulter/smart-keymap/tree/master/stm32-embassy-smart-keyboard
 
 <img src="https://raw.githubusercontent.com/rgoulter/keyboard-labs/master/docs/images/photo-keyboard-x-1-mx-tented.JPG" width=600 />
